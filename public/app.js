@@ -1,19 +1,3 @@
-const menuButton = document.querySelector('.menu-toggle');
-const navLinks = document.querySelector('.nav-links');
-menuButton?.addEventListener('click', () => {
-  const open = navLinks.classList.toggle('open');
-  menuButton.setAttribute('aria-expanded', String(open));
-  menuButton.textContent = open ? '×' : '☰';
-});
-navLinks?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  navLinks.classList.remove('open');
-  menuButton?.setAttribute('aria-expanded', 'false');
-  if (menuButton) menuButton.textContent = '☰';
-}));
-const form = document.querySelector('#enquiry-form');
-form?.addEventListener('submit', event => {
-  event.preventDefault();
-  const note = document.querySelector('#form-note');
-  note.textContent = 'This is a homepage preview. The enquiry form is not connected yet; add the client-approved email, phone or CRM destination before accepting live enquiries.';
-  note.classList.add('form-note-alert');
-});
+const menuButton=document.querySelector('.menu-toggle');const navLinks=document.querySelector('.nav-links');menuButton?.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'×':'☰'});navLinks?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton?.setAttribute('aria-expanded','false');if(menuButton)menuButton.textContent='☰'}));
+const slides=[...document.querySelectorAll('.hero-slide')],dots=[...document.querySelectorAll('.slide-dots button')],count=document.querySelector('.slide-count');let current=0,timer;function showSlide(index){current=(index+slides.length)%slides.length;slides.forEach((slide,i)=>slide.classList.toggle('active',i===current));dots.forEach((dot,i)=>dot.classList.toggle('active',i===current));if(count)count.innerHTML=String(current+1).padStart(2,'0')+' <i>/</i> 03';}function restart(){clearInterval(timer);timer=setInterval(()=>showSlide(current+1),6000)}document.querySelector('.next')?.addEventListener('click',()=>{showSlide(current+1);restart()});document.querySelector('.prev')?.addEventListener('click',()=>{showSlide(current-1);restart()});dots.forEach((dot,i)=>dot.addEventListener('click',()=>{showSlide(i);restart()}));if(slides.length>1)restart();
+document.querySelectorAll('.faq-list details').forEach(item=>{const icon=item.querySelector('summary span');const sync=()=>{if(icon)icon.textContent=item.open?'−':'＋'};sync();item.addEventListener('toggle',sync)});
