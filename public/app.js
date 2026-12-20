@@ -20,7 +20,11 @@ document.querySelectorAll('.faq-list details').forEach(item=>{const icon=item.qu
     '.callout-photo','.callout-copy',
     '.testimonial-grid article',
     '.faq-image','.faq-list details',
-    '.closing-line .wrap'
+    '.closing-line .wrap',
+    '.about-intro-image','.about-intro-copy','.about-purpose-card',
+    '.about-band-copy','.about-band-image','.about-values-grid article',
+    '.about-steps-lead','.about-step-list article','.about-audience-copy','.about-audience-image',
+    '.about-contact-inner'
   ];
   const nodes=[...new Set(revealTargets.flatMap(selector=>document.querySelectorAll(selector)))];
   nodes.forEach((node,index)=>{
