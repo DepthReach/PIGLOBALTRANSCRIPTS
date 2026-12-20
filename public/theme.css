@@ -41,3 +41,74 @@
 @media(prefers-reduced-motion:reduce){.floating-whatsapp{transition:none}}
 
 .floating-whatsapp .wa-icon svg{width:20px;height:20px;display:block}
+
+
+/* Readability and scale refinement — PI Global homepage */
+body{font-size:17px;color:#202830}
+p{color:#252d35}
+.hero-copy{padding:34px 0 112px;max-width:760px}
+.hero h1{font-size:clamp(54px,6.3vw,84px);line-height:1.06}
+.hero-lede{font-size:18px;line-height:1.85;color:#fff;max-width:720px}
+.hero-actions{gap:30px;flex-wrap:wrap;position:relative;z-index:4}
+.btn{font-size:14px;padding:17px 25px;min-height:54px}
+.hero-text-link{font-size:14px}
+.hero-controls{left:auto;right:max(28px,calc((100% - 1160px)/2));bottom:26px;gap:14px}
+.slide-arrow{width:42px;height:42px;font-size:20px}
+.slide-dots button{width:9px;height:9px}
+.slide-dots button.active{width:25px}
+.slide-count{font-size:12px}
+.hero-caption{left:max(28px,calc((100% - 1160px)/2));right:auto;bottom:38px;font-size:9px}
+.nav-links{gap:25px;font-size:15px}
+.nav-links>a:not(.nav-cta){font-size:15px}
+.nav-cta{font-size:14px;padding:15px 20px}
+.top-inner>span,.top-inner>div{font-size:12px}
+.copy>p,.center-head>p,.stats-heading>p,.process-lead>p,.g2k-intro>p{font-size:16px;line-height:1.9;color:#252d35}
+.get-to-know .g2k-intro>p{color:#f0f1f2}
+.g2k-card p,.g2k-card li{font-size:15px;line-height:1.8;color:#252d35}
+.g2k-card h3{font-size:25px}
+.text-link,.service-card a{font-size:13px}
+.eyebrow{font-size:12px;letter-spacing:.16em}
+.photo-stamp{font-size:11px}.photo-stamp b{font-size:13px}
+.service-card>img{height:190px}
+.service-card>div{padding:24px}
+.service-card small{font-size:11px}
+.service-card h3{font-size:22px;line-height:1.25}
+.service-card p{font-size:15px;line-height:1.75;color:#252d35;min-height:92px}
+.step-grid h3{font-size:22px}
+.step-grid p,.step-grid article p{font-size:15px;line-height:1.8;color:#252d35}
+.copy h2,.center-head h2,.process-lead h2,.stats-heading h2{font-size:clamp(42px,4.4vw,58px)}
+.faq-list summary{font-size:18px}
+.faq-list details p{font-size:15px;line-height:1.85;color:#252d35}
+.closing-line p{font-size:16px;color:#252d35}
+.footer-col p,.footer-col>a,.footer-col small{font-size:13px;line-height:1.9}
+.footer-brand-col>p{font-size:14px}
+.footer-bottom{font-size:12px}
+@media(max-width:1000px){
+ .nav-links{gap:16px}
+ .nav-links>a:not(.nav-cta){font-size:14px}
+ .nav-cta{font-size:13px}
+}
+@media(max-width:720px){
+ .hero-copy{padding:25px 0 100px}
+ .hero h1{font-size:clamp(45px,10vw,62px)}
+ .hero-lede{font-size:16px;line-height:1.75}
+ .hero-actions{gap:15px}
+ .btn{font-size:13px;padding:15px 18px;min-height:50px}
+ .hero-text-link{font-size:13px}
+ .hero-controls{left:auto;right:18px;bottom:18px;gap:8px}
+ .slide-arrow{width:34px;height:34px;font-size:17px}
+ .slide-count{font-size:10px;margin-left:3px}
+ .hero-caption{left:18px;right:auto;bottom:28px;font-size:7px}
+ .nav-links>a{font-size:15px}
+ .copy>p,.center-head>p,.stats-heading>p,.process-lead>p,.g2k-intro>p{font-size:16px}
+ .service-card h3{font-size:21px}
+ .service-card p{font-size:15px;min-height:0}
+ .g2k-card p,.g2k-card li{font-size:14px}
+ .faq-list summary{font-size:17px}
+}
+@media(max-width:420px){
+ .hero-actions{align-items:flex-start;flex-direction:column;gap:13px}
+ .hero-controls{right:14px;bottom:13px}
+ .hero-caption{display:none}
+ .hero-copy{padding-bottom:105px}
+}
