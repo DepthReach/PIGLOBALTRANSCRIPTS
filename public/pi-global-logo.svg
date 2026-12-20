@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="title desc">
+<title id="title">PI Global Transcript</title><desc id="desc">Gold globe and verified document emblem with PI Global Transcript wordmark.</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ead9a6"/><stop offset=".55" stop-color="#c5a66c"/><stop offset="1" stop-color="#a98545"/></linearGradient></defs>
+<g transform="translate(8 9)" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M51 12C26 18 10 42 12 68c2 22 17 39 38 45M83 12c25 6 41 30 39 56-1 13-7 25-16 34" stroke-width="3"/>
+<path d="M25 26l-10-4 2 12M20 48l-12 1 7 10M25 77l-11 6 12 5M105 25l10-4-2 12M110 48l12 1-7 10M105 77l11 6-12 5" stroke-width="2.5"/>
+<circle cx="67" cy="57" r="38"/><path d="M29 57h76M67 19c-14 15-19 26-19 38s5 23 19 38M67 19c14 15 19 26 19 38s-5 23-19 38M43 32c14 8 34 8 48 0M43 82c14-8 34-8 48 0"/>
+<path d="M76 47h34l17 17v48H76z" fill="#172b49"/><path d="M110 47v18h17M87 77h27M87 89h19M87 101l8 7 18-19" stroke-width="3"/>
+</g>
+<text x="166" y="76" fill="#172b49" font-family="Manrope,Arial,sans-serif" font-size="47" font-weight="800" letter-spacing="1.2">PI GLOBAL</text>
+<text x="166" y="122" fill="#b08d51" font-family="Manrope,Arial,sans-serif" font-size="37" font-weight="800" letter-spacing="2.3">TRANSCRIPT</text>
+<path d="M166 137h520" stroke="#c5a66c" stroke-width="1.5"/>
+<text x="166" y="158" fill="#5b6470" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.1">TRANSCRIPT  •  VERIFICATION  •  ATTESTATION</text>
+</svg>
