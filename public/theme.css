@@ -176,3 +176,29 @@ p{color:#252d35}
 .about-contact .btn{flex-shrink:0}
 @media(max-width:900px){.about-intro-grid,.about-band-grid,.about-audience-grid{gap:38px}.about-values-grid{grid-template-columns:repeat(2,1fr)}.about-steps-grid{gap:35px}.about-purpose-grid{gap:16px}.about-purpose-card{padding:27px 22px}}
 @media(max-width:680px){.about-hero{min-height:330px}.about-hero-inner{padding:60px 0 48px}.about-hero-inner>p{font-size:16px}.about-intro-grid,.about-band-grid,.about-audience-grid,.about-steps-grid{grid-template-columns:1fr;gap:34px}.about-intro-image,.about-band-image,.about-audience-image,.about-intro-image img,.about-band-image img,.about-audience-image img{min-height:300px}.about-image-note{right:0;bottom:15px}.about-purpose-grid{grid-template-columns:1fr}.about-purpose-card.about-purpose-featured{transform:none}.about-values-grid{grid-template-columns:1fr}.about-band{padding:64px 0}.about-steps{padding:60px 0}.about-steps-lead{padding:32px 25px}.about-contact-inner{align-items:flex-start;flex-direction:column}.about-contact{padding:54px 0}}
+
+
+/* University & institution showcase — eLearning-inspired moving card rail */
+.university-showcase{position:relative;overflow:hidden;margin-top:38px;padding:12px 0 24px;mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%)}
+.university-track{display:flex;align-items:stretch;gap:18px;width:max-content;animation:uni-marquee 72s linear infinite}
+.university-showcase:hover .university-track,.university-showcase:focus-within .university-track{animation-play-state:paused}
+.uni-card{width:208px;height:248px;flex:0 0 208px;perspective:1000px}
+.uni-card-link{display:block;width:100%;height:100%;color:inherit;outline-offset:5px}
+.uni-card-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.72,.2,1)}
+.uni-card:hover .uni-card-inner,.uni-card:focus-within .uni-card-inner{transform:rotateY(180deg)}
+.uni-card-front,.uni-card-back{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px 16px;background:#fff;color:var(--navy);border-bottom:4px solid var(--gold);backface-visibility:hidden;box-shadow:0 12px 30px rgba(0,0,0,.13)}
+.uni-card-front{gap:10px}
+.uni-index{align-self:flex-start;color:#a48654;font:800 10px Manrope;letter-spacing:.16em}
+.uni-logo-wrap{width:94px;height:94px;display:grid;place-items:center;background:#fff;border:1px solid #eee8dc;border-radius:50%;padding:12px;margin:0 auto 3px}
+.uni-logo-wrap img{width:100%;height:100%;object-fit:contain}
+.uni-logo-fallback{display:none;width:100%;height:100%;place-items:center;border-radius:50%;background:var(--ivory);color:var(--navy);font:800 18px Manrope}
+.uni-card-front>b,.uni-card-back>b{font:600 17px/1.25 'Playfair Display',serif;max-width:100%}
+.uni-card-front>small,.uni-card-back>small{font:800 9px Manrope;letter-spacing:.13em;text-transform:uppercase;color:#a48654}
+.uni-card-back{transform:rotateY(180deg);background:var(--deep);color:#fff;border-color:var(--gold);gap:13px}
+.uni-back-mark{display:grid;place-items:center;width:62px;height:62px;border:1px solid var(--gold);border-radius:50%;color:var(--gold2);font:700 15px Manrope}
+.uni-card-back>b{color:#fff}
+.uni-visit{margin-top:6px;padding:10px 14px;background:var(--gold);color:var(--deep);font:800 10px Manrope;letter-spacing:.04em}
+.uni-note{max-width:760px;margin:18px auto 0;text-align:center;color:#e0d5c1;font-size:11px;line-height:1.7;letter-spacing:.025em}
+@keyframes uni-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:700px){.university-showcase{margin-inline:-10px}.uni-card{width:178px;height:224px;flex-basis:178px}.uni-logo-wrap{width:78px;height:78px}.uni-card-front>b,.uni-card-back>b{font-size:15px}.uni-card-front,.uni-card-back{padding:16px 12px}.university-track{gap:13px;animation-duration:58s}}
+@media(prefers-reduced-motion:reduce){.university-track{animation:none}.uni-card-inner{transition:none}.uni-card:hover .uni-card-inner,.uni-card:focus-within .uni-card-inner{transform:none}.uni-card-back{display:none}}
