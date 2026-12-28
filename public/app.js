@@ -12,7 +12,7 @@ document.querySelectorAll('.faq-list details').forEach(item=>{const icon=item.qu
     '.process-lead','.step-grid article',
     '.feature-image','.feature-copy',
     '.what-grid .copy','.what-image',
-    '.university-rail .uni-placeholder',
+    '.university-showcase .uni-card',
     '.method-image','.method-grid .copy',
     '.stats-heading','.stats-grid article',
     '.serve-grid .copy','.serve-image',
