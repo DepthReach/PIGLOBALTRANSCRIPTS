@@ -280,3 +280,14 @@ body{font-size:17px;line-height:1.8}
  .service-check-list li,.service-steps li{font-size:15px}
  .footer-col p,.footer-col>a,.footer-col small{font-size:13px}
 }
+
+
+/* Homepage announcement ticker */
+.announcement-strip{height:34px;display:flex;align-items:center;overflow:hidden;background:#dce8f3;border-bottom:1px solid #c7d8e8;color:#203b5b;white-space:nowrap}
+.announcement-track{display:flex;align-items:center;gap:34px;width:max-content;min-width:max-content;animation:pi-announcement-marquee 34s linear infinite}
+.announcement-track span{font:800 11px Manrope,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.announcement-track i{font-style:normal;color:#a48654;font-size:13px}
+.announcement-strip:hover .announcement-track{animation-play-state:paused}
+@keyframes pi-announcement-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:720px){.announcement-strip{height:31px}.announcement-track{gap:22px;animation-duration:28s}.announcement-track span{font-size:9px;letter-spacing:.1em}}
+@media(prefers-reduced-motion:reduce){.announcement-track{animation:none}}
