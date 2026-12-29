@@ -42,3 +42,11 @@ document.querySelectorAll('.faq-list details').forEach(item=>{const icon=item.qu
   },{threshold:0.12,rootMargin:'0px 0px -45px 0px'});
   nodes.forEach(node=>observer.observe(node));
 })();
+
+/* Mobile service submenu */
+document.querySelectorAll('.nav-subtoggle').forEach(button=>button.addEventListener('click',()=>{
+ const menu=button.parentElement.querySelector('.nav-drop-menu');
+ const open=menu?.classList.toggle('submenu-open')||false;
+ button.setAttribute('aria-expanded',String(open));
+ button.textContent=open?'−':'＋';
+}));
