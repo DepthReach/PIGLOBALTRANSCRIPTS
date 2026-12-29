@@ -239,3 +239,44 @@ p{color:#252d35}
 .service-faq details[open] summary:after{content:'−'}
 .service-faq details p{margin:12px 0 0;color:#58636d;font-size:14px;line-height:1.8}
 @media(max-width:900px){.service-side{position:static}.service-feature-image{height:250px}}
+
+
+/* PI Global readability pass — larger type across navigation and content */
+body{font-size:17px;line-height:1.8}
+.topline{font-size:13px}
+.brand-name{font-size:15px}.brand-name strong{font-size:16px}.brand-name small{font-size:9px}
+.nav-links{font-size:14px;gap:30px}.nav-cta{font-size:13px;padding:15px 20px}
+.nav-links>a,.nav-drop-trigger{font-size:14px}
+.nav-drop-menu a{font-size:14px;padding:12px 18px}
+.hero h1{font-size:clamp(54px,6.5vw,84px)}
+.hero-lede{font-size:18px;line-height:1.85}
+.copy>p,.g2k-intro>p,.center-head>p,.stats-heading>p,.process-lead>p{font-size:16px;line-height:1.9}
+.copy h2,.center-head h2,.process-lead h2,.stats-heading h2{font-size:clamp(40px,4.4vw,54px)}
+.service-card h3{font-size:21px}.service-card p{font-size:14px}
+.step-grid h3{font-size:22px}.step-grid p{font-size:14px}
+.feature-copy h2,.callout h2,.closing-line h2{font-size:clamp(42px,4.5vw,56px)}
+.feature-copy>p,.callout-copy>p{font-size:15px}
+.what-points h3,.method-list h3,.trust-points h3,.serve-list h3{font-size:20px}
+.what-points p,.method-list p,.trust-points p,.serve-list p{font-size:14px}
+.faq-list summary{font-size:17px}.faq-list details p{font-size:15px}
+.footer-col h3{font-size:18px}.footer-col p,.footer-col>a,.footer-col small{font-size:13px}
+.footer-brand-col>p{font-size:14px}
+.inner-hero h1{font-size:clamp(48px,5.5vw,70px)}
+.inner-hero-content>p{font-size:19px}
+.inner-detail-copy>p{font-size:17px;line-height:1.9}
+.service-content-heading{font-size:25px}
+.service-check-list li,.service-steps li{font-size:16px;line-height:1.85}
+.inner-checklist h3{font-size:23px}.inner-checklist li{font-size:15px}
+.service-faq h3{font-size:34px}.service-faq summary{font-size:17px}.service-faq details p{font-size:15px}
+.inner-service-card h3{font-size:21px}.inner-service-card p{font-size:14px}
+.inner-cta h2{font-size:clamp(38px,4vw,52px)}.inner-cta p{font-size:16px}
+@media(max-width:720px){
+ body{font-size:16px}
+ .nav-links>a,.nav-drop-trigger{font-size:16px}
+ .hero h1{font-size:clamp(43px,11vw,62px)}
+ .hero-lede{font-size:15px}
+ .inner-detail-copy>p{font-size:16px}
+ .service-content-heading{font-size:23px}
+ .service-check-list li,.service-steps li{font-size:15px}
+ .footer-col p,.footer-col>a,.footer-col small{font-size:13px}
+}
