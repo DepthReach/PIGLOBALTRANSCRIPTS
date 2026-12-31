@@ -50,3 +50,18 @@ document.querySelectorAll('.nav-subtoggle').forEach(button=>button.addEventListe
  button.setAttribute('aria-expanded',String(open));
  button.textContent=open?'−':'＋';
 }));
+
+/* Homepage service-experience carousel controls */
+document.querySelectorAll('.experience-slider').forEach(slider=>{
+ const track=slider.querySelector('.experience-track');
+ const previous=slider.querySelector('.experience-prev');
+ const next=slider.querySelector('.experience-next');
+ const move=direction=>{
+  const card=track?.querySelector('.experience-card');
+  if(!card)return;
+  const gap=parseFloat(getComputedStyle(track).columnGap)||16;
+  track.scrollBy({left:direction*(card.getBoundingClientRect().width+gap),behavior:'smooth'});
+ };
+ previous?.addEventListener('click',()=>move(-1));
+ next?.addEventListener('click',()=>move(1));
+});
