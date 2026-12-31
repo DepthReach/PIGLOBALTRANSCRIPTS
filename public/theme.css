@@ -351,3 +351,25 @@ body{font-size:17px;line-height:1.8}
  .service-faq h3{font-size:30px}
  .service-faq details{padding:16px}
 }
+
+/* Homepage testimonial flip cards */
+.testimonial-flip-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:stretch}
+.testimonial-flip{min-width:0;min-height:285px;perspective:1100px;outline:none}
+.testimonial-flip-inner{position:relative;width:100%;height:100%;min-height:285px;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.7,.2,1)}
+.testimonial-flip:hover .testimonial-flip-inner,.testimonial-flip:focus .testimonial-flip-inner,.testimonial-flip:focus-within .testimonial-flip-inner{transform:rotateY(180deg)}
+.testimonial-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px 20px;border:1px solid rgba(190,160,91,.55);border-radius:15px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 12px 30px rgba(15,34,57,.09);overflow:hidden}
+.testimonial-front{background:linear-gradient(145deg,#102947,#18395c);color:#fff}
+.testimonial-front:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(215,183,111,.18);border-radius:50%;right:-70px;bottom:-70px;box-shadow:0 0 0 18px rgba(215,183,111,.04),0 0 0 38px rgba(215,183,111,.03)}
+.testimonial-stars{color:#d8b66b;letter-spacing:3px;font-size:15px;margin-bottom:18px}
+.testimonial-kicker{font-size:9px;letter-spacing:1.4px;color:#d8b66b;font-weight:800;margin-bottom:18px}
+.testimonial-front h3{font:600 21px/1.25 'Playfair Display',serif;color:#fff;margin:0 0 12px}
+.testimonial-front p{font-size:12px;color:#d7e0e8;margin:0}
+.testimonial-turn{position:absolute;right:18px;bottom:15px;color:#d8b66b;font-size:21px}
+.testimonial-back{transform:rotateY(180deg);background:#fbf9f3;color:#18304c;border-color:#d2b66f}
+.testimonial-back .testimonial-stars{margin-bottom:16px}
+.testimonial-back>p{font:500 15px/1.7 'DM Sans',sans-serif;color:#263b53;margin:0 0 18px}
+.testimonial-back small{font-size:10px;line-height:1.5;color:#7b806f;margin-top:auto}
+@media(max-width:1100px){.testimonial-flip-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.testimonial-flip-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.testimonial-flip,.testimonial-flip-inner{min-height:255px}.testimonial-face{padding:18px 15px}.testimonial-front h3{font-size:18px}.testimonial-back>p{font-size:13px;line-height:1.6}.testimonial-stars{font-size:13px;margin-bottom:13px}}
+@media(max-width:380px){.testimonial-flip-grid{gap:9px}.testimonial-flip,.testimonial-flip-inner{min-height:245px}.testimonial-face{padding:15px 12px}.testimonial-front h3{font-size:16px}.testimonial-back>p{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.testimonial-flip-inner{transition:none}}
