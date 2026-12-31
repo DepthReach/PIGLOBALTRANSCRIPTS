@@ -373,3 +373,21 @@ body{font-size:17px;line-height:1.8}
 @media(max-width:720px){.testimonial-flip-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.testimonial-flip,.testimonial-flip-inner{min-height:255px}.testimonial-face{padding:18px 15px}.testimonial-front h3{font-size:18px}.testimonial-back>p{font-size:13px;line-height:1.6}.testimonial-stars{font-size:13px;margin-bottom:13px}}
 @media(max-width:380px){.testimonial-flip-grid{gap:9px}.testimonial-flip,.testimonial-flip-inner{min-height:245px}.testimonial-face{padding:15px 12px}.testimonial-front h3{font-size:16px}.testimonial-back>p{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.testimonial-flip-inner{transition:none}}
+
+/* Homepage service-experience carousel */
+.experience-slider{position:relative;overflow:hidden;padding:8px 2px 18px}
+.experience-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 2px 20px;scrollbar-width:none}
+.experience-track::-webkit-scrollbar{display:none}
+.experience-card{scroll-snap-align:start;min-height:250px;padding:28px 24px;display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(150deg,#102947,#1b3b5c);border:1px solid rgba(196,165,102,.65);border-radius:3px 22px 3px 22px;color:#fff;box-shadow:0 12px 32px rgba(15,34,57,.12);transition:transform .35s ease,box-shadow .35s ease}
+.experience-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(15,34,57,.18)}
+.experience-card>span{font-size:10px;letter-spacing:1.6px;font-weight:800;color:#d7b66d;margin-bottom:34px}
+.experience-card h3{font:600 23px/1.25 'Playfair Display',serif;color:#fff;margin:0 0 14px}
+.experience-card p{font-size:14px;line-height:1.7;color:#e0e7ec;margin:0 0 22px}
+.experience-card b{font-size:10px;letter-spacing:.5px;color:#e3c985;margin-top:auto;text-transform:uppercase}
+.experience-controls{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:10px}
+.experience-controls button{width:38px;height:38px;border:1px solid #b99a5d;background:#fff;color:#183451;border-radius:50%;font-size:19px;cursor:pointer}
+.experience-controls button:hover{background:#183451;color:#fff}
+.experience-controls span{font-size:9px;letter-spacing:1.7px;color:#7d715c;font-weight:800}
+@media(max-width:1000px){.experience-track{grid-auto-columns:calc((100% - 32px)/3)}}
+@media(max-width:720px){.experience-track{grid-auto-columns:82%;gap:13px}.experience-card{min-height:235px;padding:24px 22px}.experience-card>span{margin-bottom:25px}.experience-card h3{font-size:22px}.experience-card p{font-size:14px}}
+@media(max-width:390px){.experience-track{grid-auto-columns:88%}.experience-card{padding:21px 18px}}
