@@ -391,3 +391,21 @@ body{font-size:17px;line-height:1.8}
 @media(max-width:1000px){.experience-track{grid-auto-columns:calc((100% - 32px)/3)}}
 @media(max-width:720px){.experience-track{grid-auto-columns:82%;gap:13px}.experience-card{min-height:235px;padding:24px 22px}.experience-card>span{margin-bottom:25px}.experience-card h3{font-size:22px}.experience-card p{font-size:14px}}
 @media(max-width:390px){.experience-track{grid-auto-columns:88%}.experience-card{padding:21px 18px}}
+
+/* Homepage testimonial showcase */
+.testimonial-showcase{padding:4px 0 0}
+.testimonial-showcase-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 36px)/3);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:12px 3px 22px;scrollbar-width:none}
+.testimonial-showcase-track::-webkit-scrollbar{display:none}
+.testimonial-quote{position:relative;min-height:260px;scroll-snap-align:start;background:#fff;border:1px solid #e4dccb;border-top:3px solid #b89a5e;padding:28px 26px 24px;box-shadow:0 12px 30px rgba(19,39,62,.07);display:flex;flex-direction:column}
+.testimonial-quote:after{content:"";position:absolute;right:0;bottom:0;width:60px;height:4px;background:#b89a5e}
+.quote-mark{position:absolute;right:22px;top:10px;font:700 62px/1 Georgia,serif;color:#eee7d8}
+.quote-stars{position:relative;color:#b79650;letter-spacing:3px;font-size:14px;margin:8px 0 18px}
+.testimonial-quote>p{position:relative;font:500 16px/1.75 'DM Sans',sans-serif;color:#233a55;margin:0 0 24px}
+.testimonial-quote>span{margin-top:auto;font-size:10px;letter-spacing:.7px;text-transform:uppercase;color:#8a7957;font-weight:700}
+.testimonial-showcase-controls{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:5px}
+.testimonial-showcase-controls button{width:40px;height:40px;border:1px solid #b99a5d;background:#fff;color:#183451;border-radius:50%;font-size:19px;cursor:pointer;transition:background .2s,color .2s}
+.testimonial-showcase-controls button:hover{background:#183451;color:#fff}
+.testimonial-showcase-controls span{font-size:9px;letter-spacing:1.6px;color:#7d715c;font-weight:800}
+.testimonial-note{text-align:center;font-size:10px;line-height:1.5;color:#898477;margin:13px auto 0;max-width:650px}
+@media(max-width:900px){.testimonial-showcase-track{grid-auto-columns:calc((100% - 18px)/2)}}
+@media(max-width:620px){.testimonial-showcase-track{grid-auto-columns:88%;gap:13px}.testimonial-quote{min-height:235px;padding:24px 21px}.testimonial-quote>p{font-size:15px}.testimonial-showcase-controls{gap:15px}}
