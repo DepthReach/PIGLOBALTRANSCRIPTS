@@ -65,3 +65,16 @@ document.querySelectorAll('.experience-slider').forEach(slider=>{
  previous?.addEventListener('click',()=>move(-1));
  next?.addEventListener('click',()=>move(1));
 });
+
+/* Homepage testimonial carousel controls */
+document.querySelectorAll('.testimonial-showcase').forEach(showcase=>{
+ const track=showcase.querySelector('.testimonial-showcase-track');
+ const move=direction=>{
+  const card=track?.querySelector('.testimonial-quote');
+  if(!card)return;
+  const gap=parseFloat(getComputedStyle(track).columnGap)||18;
+  track.scrollBy({left:direction*(card.getBoundingClientRect().width+gap),behavior:'smooth'});
+ };
+ showcase.querySelector('.testimonial-prev')?.addEventListener('click',()=>move(-1));
+ showcase.querySelector('.testimonial-next')?.addEventListener('click',()=>move(1));
+});
