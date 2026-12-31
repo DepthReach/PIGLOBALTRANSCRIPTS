@@ -31,6 +31,7 @@
 .footer-logo{display:block;width:260px;max-width:100%;height:auto;background:#fff;border-radius:3px;padding:7px}
 .footer-brand{display:inline-flex;align-items:center}
 .footer-social{align-items:center;gap:9px}
+.footer-hours{display:block;margin-top:12px;max-width:235px;font-size:11px;line-height:1.65;color:#aeb8b4}
 .footer-social a,.footer-social .social-placeholder{width:36px;height:36px;border:1px solid #ffffff55;border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-size:15px;font-weight:800;text-decoration:none}
 .footer-social svg{width:19px;height:19px;display:block}
 .footer-social .social-placeholder{color:#d7c49b;opacity:.88;cursor:default}
