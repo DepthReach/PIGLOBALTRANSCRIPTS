@@ -1,0 +1,1 @@
+Temporary GitHub-to-Hostinger auto-deployment verification file.
